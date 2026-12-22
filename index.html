@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's For Dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="top-header">
+    <div class="top-header-inner">
+      <div class="brand-wrap">
+        <div class="brand-icon"><i class="fa-solid fa-utensils"></i></div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-ghost-btn" id="headerBookmarkBtn" type="button" aria-label="Saved recipes">
+          <i class="fa-regular fa-bookmark"></i>
+        </button>
+        <button class="icon-ghost-btn" id="tryAnotherHeaderIcon" type="button" aria-label="Random recipe">
+          <i class="fa-solid fa-clock-rotate-left"></i>
+        </button>
+        <button class="icon-ghost-btn" type="button" aria-label="Settings">
+          <i class="fa-solid fa-gear"></i>
+        </button>
+        <div class="avatar-dot" aria-label="Profile">M</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="meal-card">
+      <div class="meal-media-col">
+        <img id="recipeImage" src="./images/burger.jpg" alt="Classic Smash Burger" />
+
+        <div class="rating-floating">
+          <i class="fa-solid fa-star"></i>
+          <strong id="recipeRating">4.9</strong>
+          <span id="recipeReviews">(342 reviews)</span>
+        </div>
+
+        <div class="meta-floating">
+          <div class="meta-item">
+            <i class="fa-regular fa-clock"></i>
+            <span>Prep Time</span>
+            <strong id="prepTime">10 min</strong>
+          </div>
+          <div class="meta-item">
+            <i class="fa-solid fa-fire-burner"></i>
+            <span>Cook Time</span>
+            <strong id="cookTime">12 min</strong>
+          </div>
+          <div class="meta-item">
+            <i class="fa-solid fa-user-group"></i>
+            <span>Servings</span>
+            <strong id="servingsCount">2 people</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="meal-details-col">
+        <div class="meal-top-row">
+          <div class="tag-group">
+            <span class="tag-chip tag-diff" id="recipeDifficulty">Easy</span>
+            <span class="tag-chip tag-cat" id="recipeCategory">Fast Food</span>
+          </div>
+          <div class="action-squares">
+            <button class="square-btn" id="saveRecipeBtn" type="button" aria-label="Save recipe">
+              <i class="fa-regular fa-bookmark"></i>
+            </button>
+            <button class="square-btn" id="shareRecipeBtn" type="button" aria-label="Share recipe">
+              <i class="fa-solid fa-share-nodes"></i>
+            </button>
+          </div>
+        </div>
+
+        <h2 id="recipeTitle">Classic Smash Burger</h2>
+        <p class="meal-desc" id="recipeDescription"></p>
+
+        <div class="alert-banner" id="prepAlert" hidden>
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>Extended Preparation Time</strong>
+            <p id="prepAlertText"></p>
+          </div>
+        </div>
+
+        <div class="tabs-bar" role="tablist">
+          <button class="tab-item is-active" data-tab="ingredients" role="tab" type="button">
+            <i class="fa-solid fa-list-ul"></i> Ingredients
+          </button>
+          <button class="tab-item" data-tab="instructions" role="tab" type="button">
+            <i class="fa-solid fa-book-open"></i> Instructions
+          </button>
+          <button class="tab-item" data-tab="nutrition" role="tab" type="button">
+            <i class="fa-solid fa-chart-pie"></i> Nutrition
+          </button>
+          <button class="tab-item" data-tab="tips" role="tab" type="button">
+            <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+          </button>
+        </div>
+
+        <div class="tab-content-area">
+          <div class="tab-pane is-active" id="panel-ingredients">
+            <div class="cream-box">
+              <ol class="ing-list" id="ingredientsList"></ol>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="panel-instructions">
+            <div class="steps-stack" id="instructionsList"></div>
+          </div>
+
+          <div class="tab-pane" id="panel-nutrition">
+            <div class="nutri-grid" id="nutritionGrid"></div>
+          </div>
+
+          <div class="tab-pane" id="panel-tips">
+            <div class="tips-stack" id="tipsList"></div>
+          </div>
+        </div>
+
+        <div class="card-footer-action">
+          <button class="try-btn" id="tryAnotherBtn" type="button">
+            <i class="fa-solid fa-rotate"></i>
+            Try Another Recipe
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
